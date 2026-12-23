@@ -62,3 +62,4 @@ canvas.stk{display:block;border-radius:4px}
 table.mx{border-collapse:collapse;font-size:13px}.mx th,.mx td{border:1px solid #cbb98d;padding:2px 7px;text-align:center}.mx th.sel{background:#efe3bf}.mx td.g{color:#3d7a3a}.mx td.b{background:#f3c6b8;color:#a8352b;font-weight:bold}
 .ghl{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;max-height:200px;overflow:auto;margin:6px 0}.ghl code{background:#e6dab8;padding:1px 6px;border-radius:4px}
 .box{max-height:90vh;overflow:auto}
+@media(max-width:700px){canvas.pick{min-width:700px}.cvwrap{overflow-x:auto}.cvwrap::before{content:"Tip: landscape works best on a phone; scroll sideways to see the whole lock.";display:block;font-size:12px;color:var(--dim);margin-bottom:4px}}
